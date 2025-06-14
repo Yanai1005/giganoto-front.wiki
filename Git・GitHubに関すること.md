@@ -28,7 +28,7 @@ cd {ディレクトリパス}
 ```
 --token でアクセストークンを設定し、 --labels でJSONファイルを指定します。
 ```bash 
-github-label-setup --token {Githubのアクセストークン} --labels label.json Yanai1005/giganoto-front
+github-label-setup --token {Githubのアクセストークン} --labels labels.json Yanai1005/giganoto-front
 ```
 
 
