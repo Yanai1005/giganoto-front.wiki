@@ -21,6 +21,13 @@ PRする先は必ずreleaseブランチにすること
 
 ![image](https://github.com/user-attachments/assets/2300223c-959e-4cf2-9ace-af09d873dd5e)
 
+
+## ブランチ取得
+```
+git fetch origin
+git checkout ブランチ名
+``` 
+
 ## Labelの更新
 labelを設定したいリポジトリのディレクトリに移動します。
 ```bash
