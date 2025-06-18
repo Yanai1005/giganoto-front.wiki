@@ -27,7 +27,9 @@ PRする先は必ずreleaseブランチにすること
 git fetch origin
 git checkout ブランチ名
 ``` 
+### CopilotにIssueを作成
 
+[参考](https://aadojo.alterbooth.com/entry/2025/05/20/161502)
 ## Labelの更新
 labelを設定したいリポジトリのディレクトリに移動します。
 ```bash
