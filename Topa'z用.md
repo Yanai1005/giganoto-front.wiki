@@ -5,7 +5,8 @@
 〈使用技術〉  
 Three.js     
 Phaser.js  
-Nintendo Switch Joy-con (予定)  
+Nintendo Switch Joy-con (予定)    
+
 〈ゲーム概要〉
 
 
