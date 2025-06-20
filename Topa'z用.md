@@ -3,20 +3,29 @@
 
 
 
-### 使用技術
+# 使用技術
 
+
+
+
+## Home画面
+〈使用技術〉
+
+## Game画面
+#### ゲームの種類
+* 釣りマスター3D(仮)
+  * 使用技術
+　　Three.js     
+　　Phaser.js  
+　　Web HID API（Joy-con）
+
+## その他
 GitHub上のCopilotと壁打ちしてIsuue作成
 <img width="1440" alt="スクリーンショット 2025-06-20 16 53 05" src="https://github.com/user-attachments/assets/e0352ee6-e620-459c-adaf-2bc9634e2bed" />
 
 
-
-### Home画面
-〈使用技術〉
-## 釣りマスター3D(仮)
-#### 〈使用技術〉  
-Three.js     
-Phaser.js  
-Nintendo Switch Joy-con (予定)    
+## ゲーム説明
+### 釣りマスター3D(仮) 
 
 #### 〈ゲーム概要〉  
 最近釣りに
