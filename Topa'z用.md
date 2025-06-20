@@ -7,6 +7,9 @@
 ## フロント
 ### Home画面
 〈使用技術〉
+*  Battery Status API
+*  Network Information API
+
 
 ### Game画面
 #### ゲームの種類
