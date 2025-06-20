@@ -26,9 +26,9 @@ GitHub Copilotコードレビューのカスタム命令
 例があるため簡単に設定しました。
 
 ## 参考
-[github.blog](https://github.blog/changelog/2025-06-13-copilot-code-review-customization-for-all/)
-[GitHub Copilot にカスタム指示を追加](https://copilot-instructions.md/)
-
+[github.blog](https://github.blog/changelog/2025-06-13-copilot-code-review-customization-for-all/)  
+[GitHub Copilot にカスタム指示を追加](https://copilot-instructions.md/)   
+[GitHub Copilotにissueを作成してもらう！](https://aadojo.alterbooth.com/entry/2025/05/20/161502)
 
 
 
