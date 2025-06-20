@@ -31,6 +31,9 @@ GitHub Copilotコードレビューのカスタム命令
 <img width="965" alt="スクリーンショット 2025-06-21 2 12 42" src="https://github.com/user-attachments/assets/781ad6a5-acd2-4517-a65f-dc1ed792e104" />
 
 Amazon Q CLI を使ってゲーム作成
+遊んでました
+
+https://qiita.com/Ya71/items/3b45e5bfe735d500f710
 
 ## 参考
 [github.blog](https://github.blog/changelog/2025-06-13-copilot-code-review-customization-for-all/)  
