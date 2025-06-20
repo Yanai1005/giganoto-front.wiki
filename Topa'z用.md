@@ -4,8 +4,7 @@
 
 
 # 技術
-## 使用技術
-
+## フロント
 ### Home画面
 〈使用技術〉
 
@@ -16,9 +15,12 @@
 　　Three.js     
 　　Phaser.js  
 　　Web HID API（Joy-con）
+## インフラ
+使用技術
+- 仮
+アーキテクチャ図
 
-### その他
-#### GitHub
+## その他
 GitHub上のCopilotと壁打ちしてIsuue作成
 <img width="1440" alt="スクリーンショット 2025-06-20 16 53 05" src="https://github.com/user-attachments/assets/e0352ee6-e620-459c-adaf-2bc9634e2bed" />
 
@@ -27,6 +29,8 @@ GitHub Copilotコードレビューのカスタム命令
 例があるため簡単に[こんな風](https://github.com/Yanai1005/giganoto-front/blob/main/.github/copilot-instructions.md)に設定しました。
 
 <img width="965" alt="スクリーンショット 2025-06-21 2 12 42" src="https://github.com/user-attachments/assets/781ad6a5-acd2-4517-a65f-dc1ed792e104" />
+
+Amazon Q CLI を使ってゲーム作成
 
 ## 参考
 [github.blog](https://github.blog/changelog/2025-06-13-copilot-code-review-customization-for-all/)  
