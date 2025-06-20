@@ -4,12 +4,12 @@
 
 
 # 技術
-### 使用技術
+## 使用技術
 
-## Home画面
+### Home画面
 〈使用技術〉
 
-## Game画面
+### Game画面
 #### ゲームの種類
 * 釣りマスター3D(仮)
   * 使用技術  
@@ -17,7 +17,8 @@
 　　Phaser.js  
 　　Web HID API（Joy-con）
 
-## その他
+### その他
+#### GitHUb
 GitHub上のCopilotと壁打ちしてIsuue作成
 <img width="1440" alt="スクリーンショット 2025-06-20 16 53 05" src="https://github.com/user-attachments/assets/e0352ee6-e620-459c-adaf-2bc9634e2bed" />
 
