@@ -3,10 +3,8 @@
 
 
 
-# 使用技術
-
-
-
+# 技術
+### 使用技術
 
 ## Home画面
 〈使用技術〉
@@ -23,8 +21,15 @@
 GitHub上のCopilotと壁打ちしてIsuue作成
 <img width="1440" alt="スクリーンショット 2025-06-20 16 53 05" src="https://github.com/user-attachments/assets/e0352ee6-e620-459c-adaf-2bc9634e2bed" />
 
+GitHub Copilotコードレビューのカスタム命令
+プレビュー版リリースが最近知って試してみました
 
-## ゲーム説明
+
+参考
+[github.blog](https://github.blog/changelog/2025-06-13-copilot-code-review-customization-for-all/)
+
+
+# ゲーム説明
 ### 釣りマスター3D(仮) 
 
 #### 〈ゲーム概要〉  
