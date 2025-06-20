@@ -14,7 +14,7 @@
 ## Game画面
 #### ゲームの種類
 * 釣りマスター3D(仮)
-  * 使用技術
+  * 使用技術  
 　　Three.js     
 　　Phaser.js  
 　　Web HID API（Joy-con）
