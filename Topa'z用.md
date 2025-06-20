@@ -23,10 +23,13 @@ GitHub上のCopilotと壁打ちしてIsuue作成
 
 GitHub Copilotコードレビューのカスタム命令
 プレビュー版リリースが最近知って試してみました
+例があるため簡単に設定しました。
 
-
-参考
+## 参考
 [github.blog](https://github.blog/changelog/2025-06-13-copilot-code-review-customization-for-all/)
+[GitHub Copilot にカスタム指示を追加](https://copilot-instructions.md/)
+
+
 
 
 # ゲーム説明
