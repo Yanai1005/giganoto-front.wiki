@@ -23,7 +23,9 @@ GitHub上のCopilotと壁打ちしてIsuue作成
 
 GitHub Copilotコードレビューのカスタム命令
 プレビュー版リリースが最近知って試してみました
-例があるため簡単に設定しました。
+例があるため簡単に[こんな風](https://github.com/Yanai1005/giganoto-front/blob/main/.github/copilot-instructions.md)に設定しました。
+
+<img width="965" alt="スクリーンショット 2025-06-21 2 12 42" src="https://github.com/user-attachments/assets/781ad6a5-acd2-4517-a65f-dc1ed792e104" />
 
 ## 参考
 [github.blog](https://github.blog/changelog/2025-06-13-copilot-code-review-customization-for-all/)  
