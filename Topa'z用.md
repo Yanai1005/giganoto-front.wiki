@@ -18,7 +18,7 @@
 　　Web HID API（Joy-con）
 
 ### その他
-#### GitHUb
+#### GitHub
 GitHub上のCopilotと壁打ちしてIsuue作成
 <img width="1440" alt="スクリーンショット 2025-06-20 16 53 05" src="https://github.com/user-attachments/assets/e0352ee6-e620-459c-adaf-2bc9634e2bed" />
 
